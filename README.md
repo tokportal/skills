@@ -6,7 +6,7 @@
 
 Agent skills for operating **TokPortal** from any AI coding agent or assistant.
 
-> TokPortal is the managed social infrastructure API: real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers in 16+ countries — exposed as a REST API and an MCP server. No OAuth per account, no 25-posts/day cap, no app review.
+> Schedule posts and track results on TikTok and Instagram accounts operated by human managers. [MCP manifest](https://github.com/tokportal/tokportal-mcp/blob/main/server.json).
 
 Each skill is a `skills/<name>/SKILL.md` file (name + description frontmatter, then step-by-step instructions) that teaches the agent how to drive the `tokportal_*` MCP tools safely: it always reads live credit costs and balance before spending, follows the 428 two-step confirmation for secret-returning tools, and respects the 3-videos-per-day-per-bundle cap and the bundle lifecycle (`pending_setup → published → accepted → completed`).
 
